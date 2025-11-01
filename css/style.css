@@ -1,0 +1,42 @@
+body {
+    font-family: "PT Sans", sans-serif;
+    line-height: 1.7;
+    background-color: #f7ecde;
+}
+
+.main-heading {
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    position: relative;
+    display: inline-block;
+}
+
+.main-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: #fec260;
+    height: 35%;
+    width: 100%;
+    z-index: -1;
+    transition: height 0.2s ease-in-out;
+}
+
+.main-heading:hover::after {
+    height: 70%;
+}
+
+.form-wrapper {
+    border-block: 2px dotted;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    padding: 2rem;
+}
+
+.form-heading {
+    font-family: Righteous, cursive;
+    background-image: linear-gradient(to right, #3EA55B , #b6ae26);
+    background-clip: text;
+    color: transparent;
+}

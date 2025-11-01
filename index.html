@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <!--  Main font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Righteous&display=swap"
+        rel="stylesheet">
+
+    <!-- LOgo Image  -->
+    <link rel="icon" href="./images/bookmark.png">
+    <!--  Toastify  -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <!--  Fontawesome sheet  -->
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <!--  Bootstrap Style  -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!--  main Style  -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!--  media Style  -->
+    <link rel="stylesheet" href="./css/media.css">
+
+</head>
+
+<body>
+    <main class="py-5">
+        <div class="container">
+            <div class="heading-wrapper text-center">
+                <h1 class="main-heading text-capitalize">Bookmarker</h1>
+            </div>
+            <form>
+                <div class="form-wrapper d-flex flex-column gap-4">
+                    <h4 class="form-heading text-center">
+                        <i class="fa-solid fa-bookmark"></i>
+                        <span>Bookmark your favorite sites</span>
+                        <i class="fa-solid fa-bookmark"></i>
+                    </h4>
+
+                    <div class="input-wrapper d-flex flex-column gap-2">
+                        <label for="siteName" class="fw-semibold fs-6 text-capitalize"><i
+                                class="fa-solid fa-book"></i><span> Site Name </span></label>
+                        <input type="text" name="siteName" id="siteName" class="form-control"
+                            placeholder="Bookmark Name">
+                    </div>
+
+                    <div class="input-wrapper d-flex flex-column gap-2">
+                        <label for="siteUrl" class="fw-bolder fs-6 text-capitalize"><i
+                                class="fa-solid fa-link"></i><span> Site URL</span></label>
+                        <input type="text" name="siteUrl" id="siteUrl" class="form-control" placeholder="Website URL">
+                    </div>
+
+                    <button id="addBtn" class="btn btn-danger align-self-center col-2">Submit</button>
+                </div>
+            </form>
+
+            <table class="table bg-light text-center text-capitalize">
+                <thead>
+                    <th>index</th>
+                    <th>site name</th>
+                    <th>visit</th>
+                    <th>delete</th>
+                </thead>
+                <tbody id="tableData">
+                </tbody>
+            </table>
+
+        </div>
+    </main>
+    <!--  Toastify JS  -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <!--  Bootstrap JS  -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
